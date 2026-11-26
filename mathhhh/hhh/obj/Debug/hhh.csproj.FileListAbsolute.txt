@@ -1,0 +1,8 @@
+D:\mathhhh\hhh\bin\Debug\hhh.exe.config
+D:\mathhhh\hhh\bin\Debug\hhh.exe
+D:\mathhhh\hhh\bin\Debug\hhh.pdb
+D:\mathhhh\hhh\obj\Debug\hhh.csproj.AssemblyReference.cache
+D:\mathhhh\hhh\obj\Debug\hhh.csproj.CoreCompileInputs.cache
+D:\mathhhh\hhh\obj\Debug\hhh.exe
+D:\mathhhh\hhh\obj\Debug\hhh.pdb
+D:\mathhhh\hhh\obj\Debug\hhh.exe.config
